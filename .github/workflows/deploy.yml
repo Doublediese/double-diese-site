@@ -35,8 +35,9 @@ jobs:
       - name: Page 404 qui renvoie vers le site, pages /leggio et /da-capo (redirection) servies directement
         run: |
           cp dist/index.html dist/404.html
-          mkdir -p dist/leggio dist/da-capo
+          mkdir -p dist/leggio dist/da-capo dist/modele-economique
           cp dist/index.html dist/leggio/index.html
+          cp dist/index.html dist/modele-economique/index.html
           cp dist/index.html dist/da-capo/index.html
       - uses: actions/upload-pages-artifact@v3
         with:

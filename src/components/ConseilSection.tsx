@@ -1,13 +1,18 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
-import { useRef } from "react";
+import { useRef, useState } from "react";
+import { Link } from "react-router-dom";
+import { ArrowRight } from "lucide-react";
 import { siteContent } from "@/data/content";
+import { modeleEconomique } from "@/data/modeleEconomique";
 import ClientCard from "./ClientCard";
 
 const ConseilSection = () => {
   const { conseil } = siteContent;
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "0px 0px -20% 0px" });
+  const base = import.meta.env.BASE_URL;
+  const [imageOk, setImageOk] = useState(true);
 
   const clients = conseil.clients;
 
@@ -56,6 +61,42 @@ const ConseilSection = () => {
               </p>
             </div>
           ))}
+        </motion.div>
+
+        {/* Offre commune avec DOTS */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={isInView ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 0.8, delay: 0.3 }}
+          className="grid md:grid-cols-[18rem_1fr] border border-border mb-20 overflow-hidden"
+        >
+          {imageOk && (
+            <img
+              src={`${base}${modeleEconomique.image.fichier}`}
+              alt={modeleEconomique.image.alt}
+              onError={() => setImageOk(false)}
+              className="w-full h-48 md:h-full object-cover"
+            />
+          )}
+          <div className={`p-8 md:p-10 ${imageOk ? "" : "md:col-span-2"}`}>
+            <span className="text-primary font-body text-sm tracking-widest uppercase">
+              {modeleEconomique.encart.etiquette}
+            </span>
+            <h3 className="font-serif text-2xl md:text-3xl text-foreground mt-3 mb-4">
+              {modeleEconomique.titre}
+            </h3>
+            <p className="font-body text-lg text-muted-foreground leading-relaxed mb-6">
+              {modeleEconomique.encart.texte}
+            </p>
+            <Link
+              to="/modele-economique"
+              onClick={() => window.scrollTo({ top: 0 })}
+              className="inline-flex items-center gap-2 link-gold font-body text-primary"
+            >
+              {modeleEconomique.encart.lien}
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
         </motion.div>
 
         {/* Clients Grid */}

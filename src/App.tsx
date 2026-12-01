@@ -6,6 +6,7 @@ import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
 import LeggioPage from "./pages/LeggioPage";
+import ModeleEconomiquePage from "./pages/ModeleEconomiquePage";
 
 const queryClient = new QueryClient();
 
@@ -18,6 +19,8 @@ const App = () => (
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/leggio" element={<LeggioPage />} />
+          {/* Offre commune avec DOTS (Marielle Garagnani), 1er décembre 2026 */}
+          <Route path="/modele-economique" element={<ModeleEconomiquePage />} />
           {/* Ancienne adresse (Da Capo, renommé Leggio le 24 novembre 2026) : liens déjà envoyés */}
           <Route path="/da-capo" element={<Navigate to="/leggio" replace />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
