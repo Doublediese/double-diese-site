@@ -127,6 +127,13 @@ export const leggio = {
     objetTour: "Leggio Tour : démonstration",
   },
 
+  // Lien vers le site de Leggio (ajouté le 3 décembre 2026)
+  site: {
+    texte: "Tout Leggio, avec un guide d'exemple à ouvrir comme un spectateur, sur",
+    lien: "leggio.music",
+    url: "https://leggio.music",
+  },
+
   // Indépendance du conseil vis-à-vis de l'outil (validée par Thibault le 9 novembre 2026)
   independance:
     "Nos missions de conseil restent indépendantes de Leggio : nous ne vous le proposons que s'il répond à votre besoin.",

@@ -97,6 +97,9 @@ const LeggioPage = () => {
               </button>
             ))}
           </motion.div>
+          <p className="font-body text-lg text-ivory/80 mt-10">
+            {leggio.site.texte} <a href={leggio.site.url} className="underline decoration-primary underline-offset-4 hover:text-primary transition-colors">{leggio.site.lien}</a>
+          </p>
         </div>
       </section>
 
@@ -237,6 +240,9 @@ const LeggioPage = () => {
               <Send className="w-4 h-4" />
             </a>
           </div>
+          <p className="font-body text-lg text-foreground/80 mb-6">
+            {leggio.site.texte} <a href={leggio.site.url} className="underline decoration-primary underline-offset-4 hover:text-primary transition-colors">{leggio.site.lien}</a>
+          </p>
           <p className="text-lg text-foreground mb-10">
             <AdresseEmail email={email} sujet="Leggio" />
           </p>
