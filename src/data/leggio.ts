@@ -112,7 +112,7 @@ export const leggio = {
   auteurs: {
     titre: "Qui écrit les guides",
     paragraphes: [
-      "Thibault d'Hauthuille, critique pour Bachtrack, auteur du podcast Révolutions en musique et ancien rédacteur en chef, conçoit chaque guide et en répond.",
+      "Thibault d'Hauthuille, critique pour Bachtrack et ancien rédacteur en chef, conçoit chaque guide et en répond.",
       "Sur demande, un guide peut aussi être signé par un musicologue. Si vous avez déjà vos textes, nous les reprenons.",
     ],
   },
