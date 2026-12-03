@@ -210,7 +210,7 @@ export const siteContent = {
 
 Pendant trente ans, j'ai dirigé le marketing et la communication, quinze ans en entreprise et quinze ans dans le monde associatif, dont sept comme dirigeant. J'ai été rédacteur en chef d'une revue tirée à 700 000 exemplaires et directeur d'une radio. J'accompagne aujourd'hui festivals, institutions, ensembles et agences sur leur stratégie et leur relation aux publics.
 
-J'écris aussi : des critiques pour Bachtrack, une newsletter, « Depuis le fond de la salle », et un podcast sur l'histoire de la musique, « Révolutions en musique ». Leggio est né de ces deux métiers. Le conseil m'a appris ce dont une salle a besoin pour garder son public, l'écriture ce qu'il faut à un auditeur pour entendre vraiment une œuvre. Leggio est un guide d'écoute pour chaque concert, que je conçois et dont je réponds.`,
+J'écris aussi : des critiques pour Bachtrack et une newsletter, « Depuis le fond de la salle ». Leggio est né de ces deux métiers. Le conseil m'a appris ce dont une salle a besoin pour garder son public, l'écriture ce qu'il faut à un auditeur pour entendre vraiment une œuvre. Leggio est un guide d'écoute pour chaque concert, que je conçois et dont je réponds.`,
   },
 
   // ============================================
